@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orbit Weaver Simulator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Orbit Weaver Simulator</h1>
+      <p>Drag to launch celestial bodies and sculpt a live gravitational system.</p>
+    </header>
+
+    <section class="toolbar">
+      <button id="playPause">Pause</button>
+      <button id="clearBodies">Clear</button>
+      <button id="presetBinary">Binary Star</button>
+      <button id="presetChaos">Chaos Ring</button>
+      <label>
+        Time Scale
+        <input id="timeScale" type="range" min="0.2" max="2.5" step="0.1" value="1" />
+      </label>
+      <span id="stats"></span>
+    </section>
+
+    <canvas id="space" width="1100" height="620"></canvas>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
